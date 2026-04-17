@@ -1,0 +1,53 @@
+# --- Root Level ---
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# --- Backend (Laravel) ---
+backend/.env
+backend/.env.*
+backend/vendor/
+backend/node_modules/
+backend/public/build/
+backend/public/hot/
+backend/public/storage/
+backend/storage/*.key
+backend/storage/pail/
+backend/storage/app/public/
+backend/storage/app/uploads/*
+!backend/storage/app/uploads/.gitignore
+backend/storage/app/python_cache/
+backend/storage/framework/cache/data/
+backend/storage/framework/sessions/
+backend/storage/framework/testing/
+backend/storage/framework/views/
+backend/storage/logs/
+backend/database/database.sqlite
+backend/.phpunit.result.cache
+backend/.phpunit.cache/
+
+# --- Backend (Whisper & Python) ---
+backend/venv/
+backend/whisper/*.exe
+backend/whisper/*.dll
+backend/whisper/whisper-cli
+backend/whisper/main
+backend/whisper/models/*.bin
+backend/whisper/diarize/__pycache__/
+backend/whisper/diarize/Enrollment/__pycache__/
+backend/whisper/diarize/Enrollment/*.npz
+
+# --- Frontend (Vue) ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.env.local
+frontend/.env.*.local
+frontend/*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
